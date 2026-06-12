@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414666301373",
+    "project_id": "appnhom11",
+    "storage_bucket": "appnhom11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414666301373:android:3aa145b42a3ccb53c77cd4",
+        "android_client_info": {
+          "package_name": "com.example.doan_ltdd"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYYfi3WYQdizhMwMCe6M2Oa1F8IWQpJyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
